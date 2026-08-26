@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="渝乐盟（YULEAGUE）股份有限公司 · 巴渝修仙宗门落地页。乐盟科技、乐盟竞技、乐盟MCN三大分支，端侧AI、PK经济、自媒体矩阵。" />
+    <meta name="keywords" content="渝乐盟,YULEAGUE,乐盟科技,乐盟竞技,乐盟MCN,Territory,Warden,台球英雄榜,端侧AI" />
+    <meta name="author" content="渝乐盟 YULEAGUE" />
+    <meta property="og:title" content="渝乐盟 · 巴渝修仙宗门 · YULEAGUE" />
+    <meta property="og:description" content="立根巴渝，以器御道。聚端侧智能之锐气，行竞技江湖之豪情，传万界声影之玄音。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yuleague.cn" />
+    <title>渝乐盟 · 巴渝修仙宗门 · YULEAGUE</title>
+    <!-- Font Awesome 6 (免费) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+    <!-- 项目样式 -->
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/animations.css" />
+</head>
+<body>
+
+    <!-- ==================== 山门导航 ==================== -->
+    <nav class="navbar" id="navbar">
+        <a href="#home" class="brand">
+            <h1>渝乐盟</h1>
+            <small>· 巴渝总舵</small>
+            <span class="seal" style="transform:rotate(0deg);">YULEAGUE</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#peaks">三峰</a></li>
+            <li><a href="#treasures">法宝</a></li>
+            <li><a href="#contact">投帖</a></li>
+            <li><a href="https://github.com/xplan2026" target="_blank" rel="noopener"><i class="fab fa-github"></i> 器宗</a></li>
+        </ul>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航"><i class="fas fa-bars"></i></button>
+    </nav>
+
+    <!-- ==================== 正殿 (Hero) ==================== -->
+    <section class="hero" id="home">
+        <canvas id="particleCanvas" class="particle-canvas"></canvas>
+        <canvas id="craneCanvas" class="crane-canvas"></canvas>
+        <div class="sect-name">· 山 门 谒 令 ·</div>
+        <h2>
+            渝 乐 盟
+            <small>YULEAGUE · 股份有限公司</small>
+        </h2>
+        <p class="desc">
+            立根巴渝，以器御道。<br />
+            聚 <strong>端侧智能</strong> 之锐气，<br />
+            行 <strong>竞技江湖</strong> 之豪情，<br />
+            传 <strong>万界声影</strong> 之玄音。
+        </p>
+        <div class="btn-group">
+            <a href="#treasures" class="btn btn-primary"><i class="fas fa-chess-knight"></i> 览法宝</a>
+            <a href="mailto:xplan2026@163.com" class="btn btn-outline"><i class="fas fa-feather-alt"></i> 飞书投帖</a>
+        </div>
+    </section>
+
+    <!-- ==================== 三峰 (分支) ==================== -->
+    <section class="peaks" id="peaks">
+        <div class="container">
+            <div style="text-align:center;">
+                <h2 class="section-title">· 三 峰 立 派 ·</h2>
+            </div>
+            <div class="peak-grid">
+                <!-- 峰 1: 科技 -->
+                <a href="/peaks/tech.html" class="peak-card">
+                    <div class="icon"><i class="fas fa-microchip"></i></div>
+                    <h3>天机峰 · 乐盟科技</h3>
+                    <span class="eng">LEAGUE TECH</span>
+                    <p>深耕开源软件开发与推广，专精于<strong>智能体端侧</strong>落地。以多Agent协同架构，重塑端侧AI的疆界。</p>
+                    <span class="tag"><i class="fab fa-github"></i> 开源先锋</span>
+                </a>
+                <!-- 峰 2: 竞技 -->
+                <a href="/peaks/esports.html" class="peak-card">
+                    <div class="icon"><i class="fas fa-bolt"></i></div>
+                    <h3>演武峰 · 乐盟竞技</h3>
+                    <span class="eng">LEAGUE ESPORTS</span>
+                    <p>执<strong>PK经济</strong>之牛耳，以自研APP（PK功能+会员制+区域代理）配合地推铁军，深耕台球等垂直品类。</p>
+                    <span class="tag"><i class="fas fa-trophy"></i> 台球英雄榜</span>
+                </a>
+                <!-- 峰 3: MCN -->
+                <a href="/peaks/mcn.html" class="peak-card">
+                    <div class="icon"><i class="fas fa-broadcast"></i></div>
+                    <h3>传音峰 · 乐盟MCN</h3>
+                    <span class="eng">LEAGUE MCN</span>
+                    <p>构建自媒体矩阵，以<strong>多Agent协同</strong>孵化多类型独立IP。打造端侧AI时代的内容万花筒。</p>
+                    <span class="tag"><i class="fas fa-clock"></i> 规划中 · 蓄势</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 法宝库 (产品) ==================== -->
+    <section class="treasures" id="treasures">
+        <div class="container">
+            <div style="text-align:center; margin-bottom:3rem;">
+                <h2 class="treasure-title">· 法 宝 陈 列 ·</h2>
+                <div class="section-divider">✦ 器 武 双 修 ✦</div>
+            </div>
+
+            <div class="treasure-list">
+                <!-- 法宝 1: Territory -->
+                <div class="treasure-item">
+                    <div class="treasure-icon"><i class="fas fa-brain"></i></div>
+                    <div class="treasure-info">
+                        <h4>Territory <span>· 分神领地</span></h4>
+                        <p>升级版个人博客站，通过 <strong>多Agent协同</strong> 打造多类型独立自媒体IP。开源功法，道友可自行取用。</p>
+                        <a href="https://mirage.cc.cd" target="_blank" rel="noopener" class="repo-link"><i class="fas fa-link"></i> 项目网站</a>
+                        <a href="https://github.com/xplan2026/Territory" target="_blank" rel="noopener" class="repo-link"><i class="fab fa-github"></i> 开源仓库</a>
+                        <span class="treasure-badge open"><i class="fas fa-code-branch"></i> 已开源</span>
+                    </div>
+                </div>
+
+                <!-- 法宝 2: Warden -->
+                <div class="treasure-item">
+                    <div class="treasure-icon"><i class="fas fa-chess-queen"></i></div>
+                    <div class="treasure-info">
+                        <h4>Warden <span>· 监天印</span></h4>
+                        <p>多Agent协同层级角色管理，配置津贴系统，构建 <strong>内部经济循环</strong>。宗门内政之重器。</p>
+                        <span class="treasure-badge"><i class="fas fa-lock"></i> 未开源 · 内修</span>
+                    </div>
+                </div>
+
+                <!-- 法宝 3: FDA (端侧落地) -->
+                <div class="treasure-item">
+                    <div class="treasure-icon"><i class="fas fa-robot"></i></div>
+                    <div class="treasure-info">
+                        <h4>端侧企业AI落地 <span>· FDA</span></h4>
+                        <p>专为端侧场景设计的AI落地解决方案，赋能企业智能化转型，轻量高效，安全可控。</p>
+                        <span class="treasure-badge"><i class="fas fa-microchip"></i> 企业定制</span>
+                    </div>
+                </div>
+
+                <!-- 法宝 4: 台球英雄榜 -->
+                <div class="treasure-item">
+                    <div class="treasure-icon"><i class="fas fa-flag-checkered"></i></div>
+                    <div class="treasure-info">
+                        <h4>台球英雄榜 <span>· 乾坤台球谱</span></h4>
+                        <p>区域级台球俱乐部联盟，融合 <strong>PK升级、聪明比赛、直播</strong> 为一体，重塑线下竞技生态。</p>
+                        <span class="treasure-badge"><i class="fas fa-lock"></i> 未开源 · 地推中</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 投帖 & 山脚 (Contact & Footer) ==================== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <span class="seal" style="border-color:var(--gold); color:var(--gold);">飞 书 传 音</span>
+            <p>诚邀天下豪杰，共谋端侧AI与竞技之大业。</p>
+            <a href="mailto:xplan2026@163.com" class="email"><i class="fas fa-envelope"></i> xplan2026@163.com</a>
+            <div style="margin-top:2rem; font-size:0.9rem; color:#777;">
+                <i class="fas fa-map-pin"></i> 总部：中国 · 重庆
+                <span style="margin:0 1rem;">|</span>
+                <i class="fas fa-globe"></i> 域名：yuleague.cn
+            </div>
+            <div class="footer-bar">
+                <span>© 2026 渝乐盟股份有限公司 (YULEAGUE) · 本命灵域</span>
+                <span>
+                    <a href="https://github.com/xplan2026" style="color:var(--ink-black); text-decoration:none;" target="_blank" rel="noopener">
+                        <i class="fab fa-github"></i> 宗门器宗
+                    </a>
+                    <span style="margin:0 1rem;">|</span>
+                    <i class="fas fa-cloud"></i> 部署于 Cloudflare Pages
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目脚本 -->
+    <script type="module" src="/js/particles.js"></script>
+    <script type="module" src="/js/cranes.js"></script>
+    <script type="module" src="/js/main.js"></script>
+</body>
+</html>

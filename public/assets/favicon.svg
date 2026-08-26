@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 深黛圆底 -->
+  <rect width="64" height="64" rx="8" fill="#2c4a63"/>
+  <!-- 金色圆环（宗门令牌） -->
+  <circle cx="32" cy="32" r="26" fill="none" stroke="#d4af37" stroke-width="3"/>
+  <!-- 天青内圆 -->
+  <circle cx="32" cy="32" r="18" fill="none" stroke="#a8c0d8" stroke-width="2" stroke-dasharray="4 3"/>
+  <!-- 篆书风格"渝"字（简化为抽象云纹/山形） -->
+  <path d="M32 18 L42 26 L38 40 L26 40 L22 26 Z" fill="#e8f0f8"/>
+  <path d="M32 40 L32 46" stroke="#f0dfa0" stroke-width="2"/>
+  <circle cx="32" cy="49" r="2" fill="#b31b1b"/>
+</svg>
