@@ -79,6 +79,61 @@
     animation: sealBreathe 4s ease-in-out infinite;
 }
 
+/* =============================================================
+ * 仙鹤翱翔（CSS Motion Path）
+ * ============================================================= */
+
+/* 仙鹤图层容器：铺满 hero，位于遮罩之上、文字之下 */
+.crane-layer {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+/* 单只仙鹤（外层）：沿 offset-path 飞行 */
+.crane {
+    position: absolute;
+    top: 0;
+    left: 0;
+    filter: drop-shadow(0 2px 6px rgba(20, 40, 60, 0.35));
+    /* 时长由 JS 通过 CSS 变量注入 */
+    animation: craneFly var(--fly-duration, 24s) linear infinite;
+}
+
+/* 仙鹤本体（内层 img）：翅膀扇动 / 轻盈起伏 */
+.crane-body {
+    display: block;
+    animation: craneSoar var(--flap-speed, 3s) ease-in-out infinite;
+}
+
+/* 沿轨迹移动：offset-distance 0% -> 100% */
+@keyframes craneFly {
+    from {
+        offset-distance: 0%;
+    }
+    to {
+        offset-distance: 100%;
+    }
+}
+
+/* 翅膀扇动 / 轻盈起伏：让静态精灵图呈现翱翔感 */
+@keyframes craneSoar {
+    0%, 100% {
+        transform: scaleY(1) rotate(-2deg);
+    }
+    25% {
+        transform: scaleY(0.94) rotate(1.5deg);
+    }
+    50% {
+        transform: scaleY(1) rotate(-1deg);
+    }
+    75% {
+        transform: scaleY(0.95) rotate(2deg);
+    }
+}
+
 /* 尊重系统减弱动效偏好 */
 @media (prefers-reduced-motion: reduce) {
     *,

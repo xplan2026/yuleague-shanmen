@@ -229,18 +229,12 @@ body {
     z-index: 1;
 }
 
-/* 仙鹤画布（远景） */
-.crane-canvas {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
+/* 仙鹤图层（远景，CSS Motion Path）—— 定位与层级在 animations.css 中定义 */
+.crane-layer {
     z-index: 1;
 }
 
-.hero > *:not(canvas) {
+.hero > *:not(canvas):not(.crane-layer) {
     position: relative;
     z-index: 2;
 }
